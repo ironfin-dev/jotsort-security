@@ -21,7 +21,7 @@ Jotsort's source code is private on purpose: several of its defenses only work i
 
 <!-- stats-date:start -->
 
-*Figures updated daily, rounded down. Last update: 2026-12-17 (UTC).*
+*Figures updated daily, rounded down. Last update: 2026-12-18 (UTC).*
 
 <!-- stats-date:end -->
 
