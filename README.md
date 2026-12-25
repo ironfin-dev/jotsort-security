@@ -13,15 +13,15 @@ Jotsort's source code is private on purpose: several of its defenses only work i
 | | |
 |---|---|
 | Layers of defense | 19, in five groups from the browser to the database |
-| Attackers reported to AbuseIPDB (last 90 days) | 60+ |
-| Addresses blocked automatically (last 90 days) | 60+ |
+| Attackers reported to AbuseIPDB (last 90 days) | 80+ |
+| Addresses blocked automatically (last 90 days) | 80+ |
 | Passwords stored | 0 (sign-in is through Google) |
 
 <!-- stats:end -->
 
 <!-- stats-date:start -->
 
-*Figures updated daily, rounded down. Last update: 2026-12-24 (UTC).*
+*Figures updated daily, rounded down. Last update: 2026-12-25 (UTC).*
 
 <!-- stats-date:end -->
 
